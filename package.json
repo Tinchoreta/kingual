@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/Tinchoreta/kingual#readme",
   "devDependencies": {
-    "node-sass": "^7.0.1",
+    "node-sass": "^9.0.0",
     "nodemon": "^2.0.19"
   },
   "dependencies": {
